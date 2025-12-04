@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "FolderSynchronizer": {
+      "commandName": "Project",
+      "commandLineArgs": "\"C:\\Users\\domin\\Desktop\\SOURCE\" \"C:\\Users\\domin\\Desktop\\REPLICA\" 10 \"C:\\Users\\domin\\Desktop\""
+    }
+  }
+}

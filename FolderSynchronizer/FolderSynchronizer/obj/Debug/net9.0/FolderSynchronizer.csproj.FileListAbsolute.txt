@@ -1,0 +1,14 @@
+C:\Users\domin\Desktop\FolderSynchronizer\FolderSynchronizer\bin\Debug\net9.0\FolderSynchronizer.exe
+C:\Users\domin\Desktop\FolderSynchronizer\FolderSynchronizer\bin\Debug\net9.0\FolderSynchronizer.deps.json
+C:\Users\domin\Desktop\FolderSynchronizer\FolderSynchronizer\bin\Debug\net9.0\FolderSynchronizer.runtimeconfig.json
+C:\Users\domin\Desktop\FolderSynchronizer\FolderSynchronizer\bin\Debug\net9.0\FolderSynchronizer.dll
+C:\Users\domin\Desktop\FolderSynchronizer\FolderSynchronizer\bin\Debug\net9.0\FolderSynchronizer.pdb
+C:\Users\domin\Desktop\FolderSynchronizer\FolderSynchronizer\obj\Debug\net9.0\FolderSynchronizer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\domin\Desktop\FolderSynchronizer\FolderSynchronizer\obj\Debug\net9.0\FolderSynchronizer.AssemblyInfoInputs.cache
+C:\Users\domin\Desktop\FolderSynchronizer\FolderSynchronizer\obj\Debug\net9.0\FolderSynchronizer.AssemblyInfo.cs
+C:\Users\domin\Desktop\FolderSynchronizer\FolderSynchronizer\obj\Debug\net9.0\FolderSynchronizer.csproj.CoreCompileInputs.cache
+C:\Users\domin\Desktop\FolderSynchronizer\FolderSynchronizer\obj\Debug\net9.0\FolderSynchronizer.dll
+C:\Users\domin\Desktop\FolderSynchronizer\FolderSynchronizer\obj\Debug\net9.0\refint\FolderSynchronizer.dll
+C:\Users\domin\Desktop\FolderSynchronizer\FolderSynchronizer\obj\Debug\net9.0\FolderSynchronizer.pdb
+C:\Users\domin\Desktop\FolderSynchronizer\FolderSynchronizer\obj\Debug\net9.0\FolderSynchronizer.genruntimeconfig.cache
+C:\Users\domin\Desktop\FolderSynchronizer\FolderSynchronizer\obj\Debug\net9.0\ref\FolderSynchronizer.dll
